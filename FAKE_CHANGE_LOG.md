@@ -29,3 +29,4 @@
 2022-03-28 12:10:06 +0000 - refactor module
 2022-03-31 17:30:17 +0000 - update docs
 2022-03-31 17:18:15 +0000 - update docs
+2022-04-12 14:05:20 +0000 - improve function
