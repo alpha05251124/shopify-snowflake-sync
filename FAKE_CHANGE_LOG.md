@@ -78,3 +78,4 @@
 2022-06-04 09:13:25 +0000 - improve function
 2022-06-09 12:20:20 +0000 - update code
 2022-06-09 17:46:11 +0000 - update docs
+2022-06-09 16:50:28 +0000 - refactor module
